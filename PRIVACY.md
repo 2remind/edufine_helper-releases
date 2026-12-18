@@ -1,6 +1,6 @@
 # 개인정보처리방침
 
-**K-에듀파인 과제카드·수신처 도우미** (이하 "이 프로그램")
+**교행 과제카드·수신처 도우미** (이하 "이 프로그램")
 
 시행일: 2026년 12월 16일
 
@@ -46,7 +46,7 @@ K-에듀파인에서 과제카드 선택창이 열리면, 추천을 계산하려
 
 ## 6. 문의
 
-개인정보 관련 문의와 요청은 이 저장소의 [Issues](https://github.com/2remind/edufine_helper-releases/issues) 페이지로 남겨 주세요.
+개인정보 관련 문의와 요청은 이 저장소의 [Issues](https://github.com/2remind/edufine_helper_privacy/issues) 페이지로 남겨 주세요.
 
 ## 7. 변경
 
